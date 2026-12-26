@@ -1,18 +1,18 @@
 {
-  "version": "0.1.45",
+  "version": "0.1.46",
   "files": [
     {
-      "url": "https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/download/v0.1.45/Barcode-0.1.45-arm64.zip",
-      "sha512": "zF6ALc0/8PHBbeV2YNf5i9OW4VrZ0EMJPMlqtfjYk3ZWauje8Bk473VaWnq67/hSvezUZudZZINimoKkmo428A==",
-      "size": 885005406
+      "url": "https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/download/v0.1.46/Barcode-0.1.46-arm64.zip",
+      "sha512": "RLATLNvJm2QEKoTk/aWZnIgXlhHtGin4pNegQ45dVZibnmpX+HII86Vi3oeQm9VsJHKeMiMIZ80fot0O2GsTCg==",
+      "size": 884140339
     },
     {
-      "url": "https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/download/v0.1.45/Barcode-0.1.45-arm64.dmg",
-      "sha512": "2vfcqagtUkl2fa/wRPY4rkkimvOUpt3SvLlBI1HH9/SPzXWyS41kQehFmOu503tjhWAtgrRT+XNXGcukNH7zhA==",
-      "size": 932721664
+      "url": "https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/download/v0.1.46/Barcode-0.1.46-arm64.dmg",
+      "sha512": "/VKWPuK72lFi5RKhaABIIdooIYbkGWVTvarcbBZPhQ943BHQ252uepZpNVsbDE6AiTvkBFS4mg/hNnjkd2x7wA==",
+      "size": 931813370
     }
   ],
-  "path": "https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/download/v0.1.45/Barcode-0.1.45-arm64.zip",
-  "sha512": "zF6ALc0/8PHBbeV2YNf5i9OW4VrZ0EMJPMlqtfjYk3ZWauje8Bk473VaWnq67/hSvezUZudZZINimoKkmo428A==",
-  "releaseDate": "2026-12-26T18:27:07.911Z"
+  "path": "https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/download/v0.1.46/Barcode-0.1.46-arm64.zip",
+  "sha512": "RLATLNvJm2QEKoTk/aWZnIgXlhHtGin4pNegQ45dVZibnmpX+HII86Vi3oeQm9VsJHKeMiMIZ80fot0O2GsTCg==",
+  "releaseDate": "2026-12-26T19:11:41.977Z"
 }
