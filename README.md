@@ -6,7 +6,7 @@
 - [최신 공개 릴리스](https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/latest)
 - [Mac 업데이트 피드](https://cariro.goatheaven.com/updates/latest-mac.yml)
 
-Mac용 바코드 0.1.43은 Apple Silicon용입니다. Apple 공증을 받은 `Barcode-0.1.43-arm64.dmg`를 열고 Barcode 앱을 응용 프로그램 폴더로 옮기세요. Windows에서는 [웹앱](https://app.barcode.goatheaven.com/app/)을 이용해 주세요.
+Mac용 바코드 0.1.44은 Apple Silicon용입니다. Apple 공증을 받은 `Barcode-0.1.44-arm64.dmg`를 열고 Barcode 앱을 응용 프로그램 폴더로 옮기세요. Windows에서는 [웹앱](https://app.barcode.goatheaven.com/app/)을 이용해 주세요.
 
 [Android 휴대폰 및 Galaxy Watch](https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/tag/android-2026.12.14)와 [로봇](https://github.com/GOATHEAVEN-Inc/barcode-releases/releases/tag/robot-0.3.1)은 각각의 배포 페이지에서 확인할 수 있습니다.
 
